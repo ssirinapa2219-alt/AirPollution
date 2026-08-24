@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #e0f2fe,
+        #f8fafc
+    );
+}
+
+.chart-card {
+    width: 90%;
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    margin: 0;
+
+    color: #1e293b;
+
+    font-size: 32px;
+}
+
+.subtitle {
+    margin-top: 10px;
+    margin-bottom: 30px;
+
+    color: #64748b;
+
+    font-size: 16px;
+}
+
+#chart {
+    width: 100%;
+}
+
+#chart svg {
+    width: 100%;
+    height: auto;
+}
+
+.axis path,
+.axis line {
+    stroke: #cbd5e1;
+}
+
+.axis text {
+    fill: #64748b;
+
+    font-size: 13px;
+}
+
+.grid line {
+    stroke: #e2e8f0;
+}
+
+.grid path {
+    display: none;
+}
